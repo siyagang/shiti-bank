@@ -54616,5 +54616,755 @@
       }
     ],
     "verify": "'社情民意反映制度、专家咨询制度、重大事项社会公示制度、社会听证制度'"
+  },
+  {
+    "topicId": "zk_math_g7_04",
+    "type": "numeric",
+    "prompt": "如图，点 C 在线段 AB 上，AB = 20 cm，AC = 8 cm，D 是 BC 的中点，则 AD = （　）cm。",
+    "answer": "14",
+    "explanation": "BC = AB - AC = 20 - 8 = 12 cm，D 是 BC 中点，所以 CD = 6 cm，AD = AC + CD = 8 + 6 = 14 cm。",
+    "region": "北京",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "8+(20-8)/2",
+    "id": "zk_math_g7_04_q1"
+  },
+  {
+    "topicId": "zk_math_g7_04",
+    "type": "choice",
+    "prompt": "经过两点画直线，可以画出的直线条数是（　）。",
+    "answer": "B",
+    "explanation": "基本事实：两点确定一条直线，所以经过两点有且只有一条直线。",
+    "region": "江苏",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "无数条"
+      }
+    ],
+    "verify": "'1'",
+    "id": "zk_math_g7_04_q2"
+  },
+  {
+    "topicId": "zk_math_g9_03",
+    "type": "numeric",
+    "prompt": "在平面直角坐标系中，点 P(3, -2) 关于原点对称的点的坐标是（　）。",
+    "answer": "-3，2",
+    "explanation": "关于原点对称的两点，横、纵坐标都互为相反数，所以对应点为 (-3, 2)。",
+    "region": "浙江",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "(-3, 2)",
+    "id": "zk_math_g9_03_q1"
+  },
+  {
+    "topicId": "zk_math_g9_03",
+    "type": "choice",
+    "prompt": "下列图形中，既是轴对称图形又是中心对称图形的是（　）。",
+    "answer": "C",
+    "explanation": "正方形既是轴对称图形（4 条对称轴），又是中心对称图形（对称中心为对角线交点）；等边三角形、正五边形只是轴对称图形，平行四边形只是中心对称图形。",
+    "region": "广东",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "等边三角形"
+      },
+      {
+        "key": "B",
+        "text": "平行四边形"
+      },
+      {
+        "key": "C",
+        "text": "正方形"
+      },
+      {
+        "key": "D",
+        "text": "正五边形"
+      }
+    ],
+    "verify": "'正方形'",
+    "id": "zk_math_g9_03_q2"
+  },
+  {
+    "topicId": "zk_physics_g8_02",
+    "type": "numeric",
+    "prompt": "声音在 15 ℃ 的空气中传播速度约为 340 m/s。某人对着山崖喊一声，经过 2 s 听到回声，他距山崖（　）m。",
+    "answer": "340",
+    "explanation": "声音往返的路程 s = vt = 340 m/s × 2 s = 680 m，人到山崖的距离是往返路程的一半：680 ÷ 2 = 340 m。",
+    "region": "北京",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "340*2/2",
+    "id": "zk_physics_g8_02_q1"
+  },
+  {
+    "topicId": "zk_physics_g8_02",
+    "type": "choice",
+    "prompt": "下列措施中，属于在声源处减弱噪声的是（　）。",
+    "answer": "B",
+    "explanation": "在摩托车排气管上加装消声器是从声源处减弱噪声；设隔音墙、关闭门窗是在传播过程中减弱；塞棉花是在人耳处减弱。",
+    "region": "天津",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "在公路两旁设置隔音墙"
+      },
+      {
+        "key": "B",
+        "text": "在摩托车排气管上加装消声器"
+      },
+      {
+        "key": "C",
+        "text": "在耳孔中塞上棉花"
+      },
+      {
+        "key": "D",
+        "text": "关闭门窗"
+      }
+    ],
+    "verify": "'在摩托车排气管上加装消声器'",
+    "id": "zk_physics_g8_02_q2"
+  },
+  {
+    "topicId": "zk_physics_g8_03",
+    "type": "choice",
+    "prompt": "下列现象中，属于凝华的是（　）。",
+    "answer": "B",
+    "explanation": "凝华是气态直接变成固态。冬天窗玻璃上的冰花是水蒸气直接凝华形成的；衣服变干是升华，露珠是液化，冰雪消融是熔化。",
+    "region": "河北",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "冰冻的衣服逐渐变干"
+      },
+      {
+        "key": "B",
+        "text": "冬天窗玻璃上结出冰花"
+      },
+      {
+        "key": "C",
+        "text": "清晨草叶上出现露珠"
+      },
+      {
+        "key": "D",
+        "text": "春天冰雪消融"
+      }
+    ],
+    "verify": "'冬天窗玻璃上结出冰花'",
+    "id": "zk_physics_g8_03_q1"
+  },
+  {
+    "topicId": "zk_physics_g8_03",
+    "type": "choice",
+    "prompt": "用久了的白炽灯，玻璃泡内壁会变黑，这是因为钨丝先后发生了（　）。",
+    "answer": "A",
+    "explanation": "灯丝高温下钨由固态直接变成气态是升华，气态钨遇到较冷的玻璃泡内壁又直接变成固态是凝华，所以泡壁变黑。",
+    "region": "山东",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "升华和凝华"
+      },
+      {
+        "key": "B",
+        "text": "汽化和液化"
+      },
+      {
+        "key": "C",
+        "text": "熔化和凝固"
+      },
+      {
+        "key": "D",
+        "text": "升华和凝固"
+      }
+    ],
+    "verify": "'升华和凝华'",
+    "id": "zk_physics_g8_03_q2"
+  },
+  {
+    "topicId": "zk_physics_g8_05",
+    "type": "numeric",
+    "prompt": "凸透镜的焦距为 10 cm，把物体放在距透镜 15 cm 处，所成像的像距是（　）cm。",
+    "answer": "30",
+    "explanation": "由 1/f = 1/u + 1/v 得 1/v = 1/10 - 1/15 = 1/30，所以 v = 30 cm。此时 f < u < 2f，成倒立、放大的实像。",
+    "region": "江苏",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "1/(1/10-1/15)",
+    "id": "zk_physics_g8_05_q1"
+  },
+  {
+    "topicId": "zk_physics_g8_05",
+    "type": "choice",
+    "prompt": "照相机成像时，物体到凸透镜的距离 u 与焦距 f 的关系是（　）。",
+    "answer": "A",
+    "explanation": "照相机成倒立、缩小的实像，条件是物距大于二倍焦距，即 u > 2f。",
+    "region": "浙江",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "物距大于二倍焦距，成倒立缩小的实像"
+      },
+      {
+        "key": "B",
+        "text": "物距在一倍焦距与二倍焦距之间，成倒立放大的实像"
+      },
+      {
+        "key": "C",
+        "text": "物距小于一倍焦距，成正立放大的虚像"
+      },
+      {
+        "key": "D",
+        "text": "物距等于二倍焦距，成正立等大的实像"
+      }
+    ],
+    "verify": "'物距大于二倍焦距，成倒立缩小的实像'",
+    "id": "zk_physics_g8_05_q2"
+  },
+  {
+    "topicId": "zk_physics_g8_07",
+    "type": "numeric",
+    "prompt": "一个物体在水平方向上受到 12 N 向右的拉力和 5 N 向左的阻力，它受到的合力大小是（　）N。",
+    "answer": "7",
+    "explanation": "两个力方向相反，合力大小等于二者之差：12 N - 5 N = 7 N，方向与较大的拉力相同，即水平向右。",
+    "region": "北京",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "12-5",
+    "id": "zk_physics_g8_07_q1"
+  },
+  {
+    "topicId": "zk_physics_g8_07",
+    "type": "choice",
+    "prompt": "关于惯性，下列说法正确的是（　）。",
+    "answer": "D",
+    "explanation": "惯性是物体保持原来运动状态不变的性质，一切物体在任何情况下都具有惯性，惯性大小只与质量有关，与速度、运动状态无关。",
+    "region": "天津",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "物体运动时才有惯性"
+      },
+      {
+        "key": "B",
+        "text": "物体静止时没有惯性"
+      },
+      {
+        "key": "C",
+        "text": "物体速度越大，惯性越大"
+      },
+      {
+        "key": "D",
+        "text": "一切物体都有惯性"
+      }
+    ],
+    "verify": "'一切物体都有惯性'",
+    "id": "zk_physics_g8_07_q2"
+  },
+  {
+    "topicId": "zk_physics_g8_10",
+    "type": "numeric",
+    "prompt": "用 50 N 的水平推力使物体沿力的方向移动了 4 m，推力对物体做的功是（　）J。",
+    "answer": "200",
+    "explanation": "W = Fs = 50 N × 4 m = 200 J。",
+    "region": "河北",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "50*4",
+    "id": "zk_physics_g8_10_q1"
+  },
+  {
+    "topicId": "zk_physics_g8_10",
+    "type": "choice",
+    "prompt": "下列过程中，主要将动能转化为重力势能的是（　）。",
+    "answer": "C",
+    "explanation": "滚摆上升时速度减小、高度增大，动能转化为重力势能；苹果下落是重力势能转化为动能；匀速上坡、匀速下落时动能不变。",
+    "region": "广东",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "苹果从树上落下"
+      },
+      {
+        "key": "B",
+        "text": "汽车匀速上坡"
+      },
+      {
+        "key": "C",
+        "text": "滚摆上升"
+      },
+      {
+        "key": "D",
+        "text": "跳伞运动员匀速下落"
+      }
+    ],
+    "verify": "'滚摆上升'",
+    "id": "zk_physics_g8_10_q2"
+  },
+  {
+    "topicId": "zk_physics_g9_02",
+    "type": "numeric",
+    "prompt": "两只小灯泡串联接在电压为 6 V 的电源两端，测得 L₁ 两端电压为 2.5 V，则 L₂ 两端的电压是（　）V。",
+    "answer": "3.5",
+    "explanation": "串联电路中总电压等于各部分电压之和，所以 U₂ = U - U₁ = 6 V - 2.5 V = 3.5 V。",
+    "region": "北京",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "6-2.5",
+    "id": "zk_physics_g9_02_q1"
+  },
+  {
+    "topicId": "zk_physics_g9_02",
+    "type": "choice",
+    "prompt": "关于电流的方向，下列说法正确的是（　）。",
+    "answer": "A",
+    "explanation": "物理学规定正电荷定向移动的方向为电流方向；在电源外部，电流从正极经外电路流向负极；金属导体中自由电子定向移动的方向与电流方向相反。",
+    "region": "江苏",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "正电荷定向移动的方向规定为电流的方向"
+      },
+      {
+        "key": "B",
+        "text": "负电荷定向移动的方向规定为电流的方向"
+      },
+      {
+        "key": "C",
+        "text": "电流的方向是从电源负极经外电路到正极"
+      },
+      {
+        "key": "D",
+        "text": "自由电子定向移动的方向就是电流的方向"
+      }
+    ],
+    "verify": "'正电荷定向移动的方向规定为电流的方向'",
+    "id": "zk_physics_g9_02_q2"
+  },
+  {
+    "topicId": "zk_physics_g9_07",
+    "type": "numeric",
+    "prompt": "某电磁波的频率为 1.5×10⁸ Hz，它在真空中的波长是（　）m。（电磁波在真空中的速度为 3×10⁸ m/s）",
+    "answer": "2",
+    "explanation": "由 c = λf 得 λ = c/f = 3×10⁸ ÷ (1.5×10⁸) = 2 m。",
+    "region": "浙江",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "3*10**8/(1.5*10**8)",
+    "id": "zk_physics_g9_07_q1"
+  },
+  {
+    "topicId": "zk_physics_g9_07",
+    "type": "choice",
+    "prompt": "关于能源，下列说法正确的是（　）。",
+    "answer": "C",
+    "explanation": "风能、太阳能、水能可以在自然界中不断得到补充，属于可再生能源；化石能源、核能等一旦消耗就很难在短期内得到补充，属于不可再生能源。",
+    "region": "山东",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "太阳能属于不可再生能源"
+      },
+      {
+        "key": "B",
+        "text": "核能属于可再生能源"
+      },
+      {
+        "key": "C",
+        "text": "风能属于可再生能源"
+      },
+      {
+        "key": "D",
+        "text": "化石能源属于可再生能源"
+      }
+    ],
+    "verify": "'风能属于可再生能源'",
+    "id": "zk_physics_g9_07_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_01",
+    "type": "choice",
+    "prompt": "下列变化中，属于化学变化的是（　）。",
+    "answer": "C",
+    "explanation": "粮食酿酒过程中生成了新物质（酒精），属于化学变化；冰雪融化、铁丝弯曲、酒精挥发都只是状态或形状改变，没有新物质生成，属于物理变化。",
+    "region": "北京",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "冰雪融化"
+      },
+      {
+        "key": "B",
+        "text": "铁丝弯曲"
+      },
+      {
+        "key": "C",
+        "text": "粮食酿酒"
+      },
+      {
+        "key": "D",
+        "text": "酒精挥发"
+      }
+    ],
+    "verify": "'粮食酿酒'",
+    "id": "zk_chemistry_g9_01_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_01",
+    "type": "choice",
+    "prompt": "下列性质中，属于化学性质的是（　）。",
+    "answer": "C",
+    "explanation": "可燃性需要通过化学变化才能表现出来，属于化学性质；颜色、状态、熔点都不需要发生化学变化就能表现出来，属于物理性质。",
+    "region": "天津",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "颜色"
+      },
+      {
+        "key": "B",
+        "text": "状态"
+      },
+      {
+        "key": "C",
+        "text": "可燃性"
+      },
+      {
+        "key": "D",
+        "text": "熔点"
+      }
+    ],
+    "verify": "'可燃性'",
+    "id": "zk_chemistry_g9_01_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_02",
+    "type": "numeric",
+    "prompt": "空气中氧气的体积分数约为 21%，则 100 L 空气中约含氧气（　）L。",
+    "answer": "21",
+    "explanation": "氧气体积 = 空气体积 × 氧气体积分数 = 100 L × 21% = 21 L。",
+    "region": "江苏",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "100*21/100",
+    "id": "zk_chemistry_g9_02_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_02",
+    "type": "choice",
+    "prompt": "下列物质在氧气中燃烧，产生大量白烟的是（　）。",
+    "answer": "C",
+    "explanation": "红磷在氧气中燃烧产生大量白烟（五氧化二磷固体小颗粒）；木炭发白光，硫发出蓝紫色火焰，铁丝火星四射。",
+    "region": "浙江",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "木炭"
+      },
+      {
+        "key": "B",
+        "text": "硫"
+      },
+      {
+        "key": "C",
+        "text": "红磷"
+      },
+      {
+        "key": "D",
+        "text": "铁丝"
+      }
+    ],
+    "verify": "'红磷'",
+    "id": "zk_chemistry_g9_02_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_03",
+    "type": "numeric",
+    "prompt": "钠原子的原子核内有 11 个质子和 12 个中子，它的相对原子质量约为（　）。",
+    "answer": "23",
+    "explanation": "相对原子质量 ≈ 质子数 + 中子数 = 11 + 12 = 23（电子的质量可忽略）。",
+    "region": "广东",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "11+12",
+    "id": "zk_chemistry_g9_03_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_03",
+    "type": "choice",
+    "prompt": "下列符号中，表示 2 个氢原子的是（　）。",
+    "answer": "B",
+    "explanation": "元素符号前的数字表示原子个数，2H 表示 2 个氢原子；H₂ 表示 1 个氢分子，2H₂ 表示 2 个氢分子，H 表示氢元素或 1 个氢原子。",
+    "region": "河北",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "H₂"
+      },
+      {
+        "key": "B",
+        "text": "2H"
+      },
+      {
+        "key": "C",
+        "text": "2H₂"
+      },
+      {
+        "key": "D",
+        "text": "H"
+      }
+    ],
+    "verify": "'2H'",
+    "id": "zk_chemistry_g9_03_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_06",
+    "type": "numeric",
+    "prompt": "二氧化碳中碳元素的质量分数是（　）。（相对原子质量：C-12，O-16）",
+    "answer": "3/11",
+    "explanation": "CO₂ 的相对分子质量为 12 + 16×2 = 44，碳元素质量分数 = 12/44 = 3/11，约为 27.3%。",
+    "region": "北京",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "12/44",
+    "id": "zk_chemistry_g9_06_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_06",
+    "type": "choice",
+    "prompt": "检验二氧化碳气体常用的试剂是（　）。",
+    "answer": "A",
+    "explanation": "二氧化碳能使澄清石灰水变浑浊，常用澄清石灰水检验；氢氧化钠溶液虽能吸收二氧化碳但无明显现象。",
+    "region": "天津",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "澄清石灰水"
+      },
+      {
+        "key": "B",
+        "text": "稀盐酸"
+      },
+      {
+        "key": "C",
+        "text": "紫色石蕊试液"
+      },
+      {
+        "key": "D",
+        "text": "氢氧化钠溶液"
+      }
+    ],
+    "verify": "'澄清石灰水'",
+    "id": "zk_chemistry_g9_06_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_07",
+    "type": "numeric",
+    "prompt": "某燃料中含碳的质量分数为 90%，100 g 该燃料中的碳完全燃烧生成二氧化碳，可生成 CO₂（　）g。（相对原子质量：C-12，O-16）",
+    "answer": "330",
+    "explanation": "碳的质量 = 100 g × 90% = 90 g。由 C + O₂ → CO₂ 可知，12 份碳生成 44 份二氧化碳，故 CO₂ 质量 = 90 × 44/12 = 330 g。",
+    "region": "江苏",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "verify": "90*44/12",
+    "id": "zk_chemistry_g9_07_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_07",
+    "type": "choice",
+    "prompt": "下列灭火方法中，其原理是隔绝氧气的是（　）。",
+    "answer": "B",
+    "explanation": "用锅盖盖灭着火的油锅，使可燃物与空气隔绝，属于隔绝氧气灭火；用水浇灭木材火是降低温度，砍伐树木形成隔离带是清除可燃物。",
+    "region": "山东",
+    "semester": "上册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "用嘴吹灭蜡烛"
+      },
+      {
+        "key": "B",
+        "text": "用锅盖盖灭着火的油锅"
+      },
+      {
+        "key": "C",
+        "text": "用水浇灭木材着火"
+      },
+      {
+        "key": "D",
+        "text": "砍伐树木形成隔离带"
+      }
+    ],
+    "verify": "'用锅盖盖灭着火的油锅'",
+    "id": "zk_chemistry_g9_07_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_08",
+    "type": "numeric",
+    "prompt": "用一氧化碳还原 160 g 氧化铁（Fe₂O₃），理论上可得到铁（　）g。（相对原子质量：Fe-56，O-16）",
+    "answer": "112",
+    "explanation": "Fe₂O₃ + 3CO →(高温) 2Fe + 3CO₂，Fe₂O₃ 的相对分子质量为 160，生成铁 2×56 = 112，故 160 g Fe₂O₃ 可炼得铁 112 g。",
+    "region": "浙江",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "160*112/160",
+    "id": "zk_chemistry_g9_08_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_08",
+    "type": "choice",
+    "prompt": "下列金属中，金属活动性最强的是（　）。",
+    "answer": "D",
+    "explanation": "常见金属活动性顺序为 K、Ca、Na、Mg、Al、Zn、Fe、Sn、Pb、(H)、Cu、Hg、Ag、Pt、Au，其中镁的活动性最强。",
+    "region": "广东",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "铜"
+      },
+      {
+        "key": "B",
+        "text": "铁"
+      },
+      {
+        "key": "C",
+        "text": "锌"
+      },
+      {
+        "key": "D",
+        "text": "镁"
+      }
+    ],
+    "verify": "'镁'",
+    "id": "zk_chemistry_g9_08_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_10",
+    "type": "numeric",
+    "prompt": "40 g 溶质质量分数为 10% 的氢氧化钠溶液恰好与一定量稀盐酸完全反应，参加反应的 HCl 质量是（　）g。（相对分子质量：NaOH-40，HCl-36.5）",
+    "answer": "3.65",
+    "explanation": "NaOH 的质量 = 40 g × 10% = 4 g。由 NaOH + HCl → NaCl + H₂O 可知，40 份 NaOH 与 36.5 份 HCl 恰好反应，故 HCl 质量 = 4 × 36.5/40 = 3.65 g。",
+    "region": "北京",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "4*36.5/40",
+    "id": "zk_chemistry_g9_10_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_10",
+    "type": "choice",
+    "prompt": "下列溶液中，pH 小于 7 的是（　）。",
+    "answer": "C",
+    "explanation": "稀硫酸显酸性，pH 小于 7；食盐水呈中性，pH 等于 7；肥皂水、石灰水显碱性，pH 大于 7。",
+    "region": "江苏",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "食盐水"
+      },
+      {
+        "key": "B",
+        "text": "肥皂水"
+      },
+      {
+        "key": "C",
+        "text": "稀硫酸"
+      },
+      {
+        "key": "D",
+        "text": "石灰水"
+      }
+    ],
+    "verify": "'稀硫酸'",
+    "id": "zk_chemistry_g9_10_q2"
+  },
+  {
+    "topicId": "zk_chemistry_g9_11",
+    "type": "numeric",
+    "prompt": "碳酸钠（Na₂CO₃）的相对分子质量是（　）。（相对原子质量：Na-23，C-12，O-16）",
+    "answer": "106",
+    "explanation": "Na₂CO₃ 的相对分子质量 = 23×2 + 12 + 16×3 = 46 + 12 + 48 = 106。",
+    "region": "天津",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "verify": "23*2+12+16*3",
+    "id": "zk_chemistry_g9_11_q1"
+  },
+  {
+    "topicId": "zk_chemistry_g9_11",
+    "type": "choice",
+    "prompt": "下列化肥中，属于复合肥的是（　）。",
+    "answer": "B",
+    "explanation": "含有两种或两种以上营养元素（N、P、K）的化肥是复合肥，硝酸钾同时含 K 和 N，属于复合肥；尿素只含 N，磷矿粉只含 P，氯化钾只含 K。",
+    "region": "河北",
+    "semester": "下册",
+    "source": "中考仿真题",
+    "choices": [
+      {
+        "key": "A",
+        "text": "尿素 CO(NH₂)₂"
+      },
+      {
+        "key": "B",
+        "text": "硝酸钾 KNO₃"
+      },
+      {
+        "key": "C",
+        "text": "磷矿粉"
+      },
+      {
+        "key": "D",
+        "text": "氯化钾"
+      }
+    ],
+    "verify": "'硝酸钾 KNO₃'",
+    "id": "zk_chemistry_g9_11_q2"
   }
 ]
